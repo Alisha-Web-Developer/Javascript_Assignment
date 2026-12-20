@@ -1,0 +1,127 @@
+
+/* google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* universal styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* main page styling */
+body {
+    background-color: #F4F1FA;
+    color: #24324A;
+    padding: 35px 15px;
+    line-height: 1.6;
+}
+
+/* main container styling */
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* website header styling */
+header {
+    background: linear-gradient(135deg, #24324A, #51456F);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 18px rgba(36, 50, 74, 0.15);
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 18px;
+    color: #D8CDEE;
+    font-weight: 500;
+}
+
+header span {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #E5DFF0;
+}
+
+/* question cards styling */
+.question {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #9B8BC2;
+    box-shadow: 0 4px 12px rgba(36, 50, 74, 0.06);
+    transition: 0.3s ease;
+}
+
+/* question card hover effect */
+.question:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(36, 50, 74, 0.12);
+}
+
+/* question headings styling */
+.question h2 {
+    color: #51456F;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* question description styling */
+.question p {
+    color: #6B6480;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* buttons styling */
+button {
+    background-color: #51456F;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* button hover effect */
+button:hover {
+    background-color: #9B8BC2;
+    transform: translateY(-2px);
+}
+
+/* website footer styling */
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #77708B;
+    font-size: 13px;
+}
+
+/* responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+    header h1 {
+        font-size: 25px;
+    }
+    .question {
+        padding: 20px;
+    }
+}
